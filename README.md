@@ -3,8 +3,7 @@ Thanks for stopping by! My name is Matthew. I graduated from Georgia Tech with a
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Matthew-Dworkin)
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-</div>
 
 <img align="right" alt="Coding" width="300" src="https://i.gifer.com/3AyY.gif">
